@@ -1,0 +1,510 @@
+money,brand,model,year,color,fuel_type,door,gear,motor,body_type,kilometres,currency,es_dolar,w_grupo,o_3
+10350000.0,Toyota,Corolla Cross,2022,Plateado,Nafta,5,Automática,,SUV,500.0,pesos,False,5 puertas,Moderno
+10850000.0,Jeep,Compass,2022,Blanco,Nafta,5,Automática,2.4,SUV,500.0,pesos,False,5 puertas,Moderno
+35500.0,Jeep,Compass,2022,Gris oscuro,Nafta,5,Automática,2.4,SUV,500.0,dólares,True,5 puertas,Moderno
+19000.0,Citroën,C4 Cactus,2022,Gris oscuro,Nafta,5,Automática,,SUV,550.0,dólares,True,5 puertas,Moderno
+5800000.0,Toyota,Corolla,2019,Gris,Nafta,4,Manual,1.8,Sedán,9000.0,pesos,False,4 puertas,Moderno
+34500.0,Jeep,Compass,2022,Negro,Nafta,5,Automática,1.3,SUV,10500.0,dólares,True,5 puertas,Moderno
+25000.0,Kia,Sorento,2014,Negro,Diésel,5,Automática,2.2,SUV,156000.0,dólares,True,5 puertas,Antiguo
+12300.0,Mercedes-Benz,Clase C,2008,Plateado,Nafta,4,Automática,1.8,Sedán,174000.0,dólares,True,4 puertas,Antiguo
+35500.0,BMW,220,2016,Blanco,Nafta,2,Automática,TURBO,Coupé,66000.0,dólares,True,2-3 puertas,Seminuevo
+6800000.0,Volkswagen,T-Cross,2019,Naranja,Nafta,5,Automática,1.6 MSI Nafta,SUV,35000.0,pesos,False,5 puertas,Moderno
+38500.0,Mercedes-Benz,Clase A,2017,Plateado,Nafta,5,Automática,3,Hatchback,55394.0,dólares,True,5 puertas,Seminuevo
+20500.0,Mercedes-Benz,Clase A,2013,Blanco,Nafta,5,Manual,1.6,Hatchback,162080.0,dólares,True,5 puertas,Antiguo
+3500000.0,Renault,Sandero,2022,Plateado,Nafta,5,Manual,,Sedán,111111.0,pesos,False,5 puertas,Moderno
+5990000.0,Volkswagen,Polo,2022,Blanco,Nafta,5,Manual,1.6,Hatchback,111111.0,pesos,False,5 puertas,Moderno
+41900.0,BMW,Serie 1,2020,Negro,Nafta,5,Automática,,Hatchback,34800.0,dólares,True,5 puertas,Moderno
+2100000.0,Ford,Ecosport,2011,Beige,Nafta,4,Manual,1.6,SUV,101000.0,pesos,False,4 puertas,Antiguo
+38500.0,Chevrolet,Trailblazer,2019,Gris,Diésel,5,Automática,,SUV,73000.0,dólares,True,5 puertas,Moderno
+2940000.0,Toyota,Etios,2015,Blanco,Nafta,5,Manual,1.5,Hatchback,83000.0,pesos,False,5 puertas,Antiguo
+2050000.0,Renault,Clio,2014,Gris,Nafta,5,Manual,1.2,Hatchback,99000.0,pesos,False,5 puertas,Antiguo
+4120000.0,Toyota,RAV4,2011,Gris,Nafta,5,Automática,2.4,SUV,180000.0,pesos,False,5 puertas,Antiguo
+4100000.0,Toyota,Etios,2018,Gris,Nafta,5,Manual,1.5,Sedán,80000.0,pesos,False,5 puertas,Seminuevo
+15000.0,Mini,Cooper,2013,Rojo,Nafta,5,Manual,1.6,Hatchback,105000.0,dólares,True,5 puertas,Antiguo
+5099000.0,Jeep,Renegade,2018,Rojo,Nafta,5,Manual,1.8,SUV,78000.0,pesos,False,5 puertas,Seminuevo
+8300000.0,Toyota,Hilux,2017,Rojo,Diésel,4,Manual,2.8,Pick-Up,170000.0,pesos,False,4 puertas,Seminuevo
+2800000.0,Fiat,Bravo,2013,Negro,Nafta,5,Manual,,Hatchback,124000.0,pesos,False,5 puertas,Antiguo
+4500000.0,Ford,Ecosport,2019,Gris,Nafta,5,Manual,1.5,SUV,61000.0,pesos,False,5 puertas,Moderno
+2400000.0,Chevrolet,Classic,2014,Gris,Nafta,5,Manual,1.6,Hatchback,38000.0,pesos,False,5 puertas,Antiguo
+5200000.0,Renault,Master,2013,Blanco,Diésel,3,Manual,2.3,Hatchback,180000.0,pesos,False,2-3 puertas,Antiguo
+7500000.0,Ford,Ranger,2021,Blanco,Diésel,4,Manual,2.2,Pick-Up,55000.0,pesos,False,4 puertas,Moderno
+2450000.0,Peugeot,408,2013,Gris oscuro,Nafta,4,Manual,2,Sedán,95000.0,pesos,False,4 puertas,Antiguo
+5200000.0,Honda,CR-V,2013,Blanco,Nafta,5,Automática,2,SUV,186700.0,pesos,False,5 puertas,Antiguo
+10200000.0,Toyota,Hilux,2022,Negro,Diésel,4,Manual,,Pick-Up,21000.0,pesos,False,4 puertas,Moderno
+2450000.0,Dodge,Journey,2011,Blanco,Nafta,5,Automática,2.4,Crossover,110000.0,pesos,False,5 puertas,Antiguo
+2585000.0,Fiat,Siena,2017,Gris,Nafta,5,Manual,1.4,Sedán,62000.0,pesos,False,5 puertas,Seminuevo
+3150000.0,Ford,Fiesta,2016,Rojo,Nafta,5,Manual,,Hatchback,68000.0,pesos,False,5 puertas,Seminuevo
+4300000.0,Hyundai,Tucson,2010,Negro,Nafta,5,Manual,2,SUV,125000.0,pesos,False,5 puertas,Antiguo
+7589900.0,Honda,HR-V,2019,Rojo,Nafta,5,Automática,1.8,SUV,39000.0,pesos,False,5 puertas,Moderno
+1950000.0,Fiat,Linea,2014,Plateado,Nafta,4,Manual,1.8,Sedán,147000.0,pesos,False,4 puertas,Antiguo
+3050000.0,Chevrolet,Onix,2016,Gris,Nafta,5,Manual,1.4,Hatchback,64000.0,pesos,False,5 puertas,Seminuevo
+3150000.0,Peugeot,408,2015,Blanco,Nafta,4,Manual,1.6,Sedán,90000.0,pesos,False,4 puertas,Antiguo
+9389900.0,Chevrolet,Equinox,2021,Plateado,Nafta,5,Automática,1.5,SUV,23000.0,pesos,False,5 puertas,Moderno
+3290000.0,Peugeot,308,2015,Blanco,Nafta,5,Automática,1.6,Hatchback,83000.0,pesos,False,5 puertas,Antiguo
+14900.0,Audi,A1,2011,Blanco,Nafta,3,Automática,1.4,Hatchback,99000.0,dólares,True,2-3 puertas,Antiguo
+3150000.0,Citroën,Aircross,2017,Plateado,Nafta/GNC,5,Automática,1.6,Hatchback,75000.0,pesos,False,5 puertas,Seminuevo
+3100000.0,Peugeot,408,2015,Gris,Nafta,4,Manual,2.0,Sedán,57000.0,pesos,False,4 puertas,Antiguo
+2750000.0,Peugeot,308,2014,Blanco,Nafta,5,Manual,1.6,Hatchback,98000.0,pesos,False,5 puertas,Antiguo
+3750000.0,Ford,Kuga,2013,Blanco,Nafta,5,Manual,2.5,SUV,85000.0,pesos,False,5 puertas,Antiguo
+11290000.0,Toyota,Corolla Cross,2022,Rojo,Híbrido/Nafta,5,Automática,1.8,SUV,510.0,pesos,False,5 puertas,Moderno
+46900.0,Jeep,Grand Cherokee,2015,Blanco,Nafta,5,Automática,3.6,SUV,44000.0,dólares,True,5 puertas,Antiguo
+2520000.0,Fiat,Palio,2018,Blanco,Nafta,5,Manual,1.4,Hatchback,53000.0,pesos,False,5 puertas,Seminuevo
+43000.0,Toyota,Camry,2018,Gris,Nafta,4,Automática,3.5,Sedán,59698.0,dólares,True,4 puertas,Seminuevo
+17900.0,Peugeot,208,2018,Negro,Nafta,5,Manual,1.6,Sedán,60202.0,dólares,True,5 puertas,Seminuevo
+5850000.0,Toyota,Corolla,2019,Gris,Nafta,4,Manual,1.8,Sedán,10000.0,pesos,False,4 puertas,Moderno
+32000.0,Mercedes-Benz,Clase E,2014,Blanco,Nafta,4,Automática,2.1,Sedán,129681.0,dólares,True,4 puertas,Antiguo
+185000.0,Mercedes-Benz,Clase E,2019,Gris,Nafta,4,Automática,3,Sedán,18594.0,dólares,True,4 puertas,Moderno
+23500.0,Hyundai,Genesis,2012,Gris,Nafta,2,Manual,,Coupé,104270.0,dólares,True,2-3 puertas,Antiguo
+79900.0,Porsche,Panamera,2010,Blanco,Nafta,4,Automática,,Sedán,59141.0,dólares,True,4 puertas,Antiguo
+2500000.0,Volkswagen,Up!,2015,Blanco,Nafta,5,Automática,1.0,Hatchback,110000.0,pesos,False,5 puertas,Antiguo
+1700000.0,Citroën,C3,2010,Azul,Nafta,5,Manual,1.6,Hatchback,141000.0,pesos,False,5 puertas,Antiguo
+2690000.0,Nissan,Tiida,2013,Dorado,Nafta,5,Manual,1.8,Hatchback,96000.0,pesos,False,5 puertas,Antiguo
+4400000.0,Citroën,C4 Cactus,2017,Blanco,Nafta,5,Automática,1.2,SUV,58000.0,pesos,False,5 puertas,Seminuevo
+3990000.0,Peugeot,208,2021,Gris,Nafta,5,Manual,1.6,Hatchback,7400.0,pesos,False,5 puertas,Moderno
+3950000.0,Citroën,C3,2020,Plateado,Nafta,5,Manual,1.6,Hatchback,38000.0,pesos,False,5 puertas,Moderno
+2290000.0,Citroën,C3,2014,Gris,Nafta,5,Manual,1.5,Hatchback,133000.0,pesos,False,5 puertas,Antiguo
+3900000.0,Jeep,Compass,2013,Gris,Nafta,5,Automática,2.4,SUV,140000.0,pesos,False,5 puertas,Antiguo
+3750000.0,Ford,Focus III,2017,Azul,Nafta,5,Manual,1.6,Hatchback,46000.0,pesos,False,5 puertas,Seminuevo
+2650000.0,Peugeot,308,2012,Gris,Nafta,5,Manual,1.6,Hatchback,139000.0,pesos,False,5 puertas,Antiguo
+58000.0,Toyota,SW4,2019,Blanco,Diésel,5,Automática,2.8,SUV,63000.0,dólares,True,5 puertas,Moderno
+5200000.0,Fiat,Toro,2018,Negro,Diésel,4,Manual,2.0,Pick-Up,59000.0,pesos,False,4 puertas,Seminuevo
+3800000.0,Toyota,Etios,2018,Gris,Nafta,4,Manual,1.5,Sedán,64000.0,pesos,False,4 puertas,Seminuevo
+3650000.0,Citroën,C4 Lounge,2017,Blanco,Nafta,4,Automática,1.6,Sedán,48000.0,pesos,False,4 puertas,Seminuevo
+4599999.0,Peugeot,208,2019,Blanco,Nafta,5,Manual,1.6,Hatchback,48000.0,pesos,False,5 puertas,Moderno
+2280000.0,Fiat,Punto,2013,Blanco,Nafta,5,Manual,1.4,Hatchback,93000.0,pesos,False,5 puertas,Antiguo
+6489000.0,Nissan,Kicks,2018,Gris,Nafta,5,Manual,1.6,Hatchback,53000.0,pesos,False,5 puertas,Seminuevo
+4450000.0,Renault,Duster Oroch,2019,Blanco,Nafta,4,Manual,1.6,SUV,40000.0,pesos,False,4 puertas,Moderno
+8490000.0,Volkswagen,Vento,2018,Blanco,Nafta,4,Manual,2.0,Sedán,44000.0,pesos,False,4 puertas,Seminuevo
+3600000.0,Peugeot,208,2014,Rojo,Nafta,5,Manual,1.6,Hatchback,82000.0,pesos,False,5 puertas,Antiguo
+6750000.0,Jeep,Compass,2018,Negro,Nafta,5,Manual,2.4,SUV,60000.0,pesos,False,5 puertas,Seminuevo
+2789900.0,Renault,Kwid,2018,Naranja,Nafta,5,Manual,1.0,Hatchback,49000.0,pesos,False,5 puertas,Seminuevo
+3189900.0,Ford,Ecosport,2014,Negro,Nafta,5,Manual,1.6,SUV,79000.0,pesos,False,5 puertas,Antiguo
+3189900.0,Ford,Ka,2019,Blanco,Nafta/GNC,4,Manual,1.5,Sedán,59000.0,pesos,False,4 puertas,Moderno
+2950000.0,Chevrolet,Spin,2014,Gris,Nafta,5,Automática,1.8,Monovolumen,140000.0,pesos,False,5 puertas,Antiguo
+4250000.0,Fiat,Argo,2022,Blanco,Nafta,5,Manual,1.3,Hatchback,2000.0,pesos,False,5 puertas,Moderno
+3450000.0,Chevrolet,Spin,2016,Blanco,Nafta,5,Manual,1.8,Monovolumen,48000.0,pesos,False,5 puertas,Seminuevo
+4200500.0,Peugeot,208,2017,Plateado,Nafta,5,Manual,1.6,Hatchback,80000.0,pesos,False,5 puertas,Seminuevo
+4590000.0,Peugeot,208,2019,Gris,Nafta,5,Manual,1.6,Hatchback,13000.0,pesos,False,5 puertas,Moderno
+4237000.0,Ford,Focus III,2016,Gris,Nafta,5,Manual,2.0,Hatchback,86000.0,pesos,False,5 puertas,Seminuevo
+2550000.0,Citroën,C3,2014,Gris,Nafta,5,Manual,1.5,Hatchback,118000.0,pesos,False,5 puertas,Antiguo
+11900000.0,Toyota,Hilux,2019,Gris,Diésel,4,Automática,2.8,Pick-Up,51700.0,pesos,False,4 puertas,Moderno
+2100500.0,Ford,Focus II,2009,Dorado,Nafta,5,Manual,2.0,Hatchback,133000.0,pesos,False,5 puertas,Antiguo
+5650000.0,Peugeot,2008,2020,Marrón,Nafta,5,Automática,1.6,SUV,26000.0,pesos,False,5 puertas,Moderno
+3500000.0,Chevrolet,Onix,2020,Blanco,Nafta,5,Manual,1.4,Hatchback,25000.0,pesos,False,5 puertas,Moderno
+5289900.0,Ford,Focus III,2018,Gris,Nafta,4,Automática,2.0,Sedán,55000.0,pesos,False,4 puertas,Seminuevo
+2350000.0,Peugeot,208,2013,Negro,Nafta,5,Manual,1.5,Hatchback,110000.0,pesos,False,5 puertas,Antiguo
+3800000.0,Chevrolet,Onix,2018,Blanco,Nafta,5,Automática,1.4,Hatchback,40000.0,pesos,False,5 puertas,Seminuevo
+5889900.0,Toyota,Yaris,2021,Blanco,Nafta,5,Automática,1.5,Hatchback,19000.0,pesos,False,5 puertas,Moderno
+78500.0,RAM,1500,2022,Gris,Nafta,4,Automática,5.7,Pick-Up,8300.0,dólares,True,4 puertas,Moderno
+7550000.0,Volkswagen,Nivus,2021,Blanco,Nafta,5,Automática,1.0,SUV,34000.0,pesos,False,5 puertas,Moderno
+3590000.0,Renault,Sandero,2018,Gris,Nafta,5,Manual,1.6,Hatchback,57000.0,pesos,False,5 puertas,Seminuevo
+6190000.0,Renault,Duster Oroch,2021,Negro,Nafta,4,Manual,2.0,SUV,26000.0,pesos,False,4 puertas,Moderno
+1610000.0,Renault,Sandero,2013,Negro,Nafta,5,Manual,1.6,Hatchback,83000.0,pesos,False,5 puertas,Antiguo
+1960000.0,Volkswagen,Gol Trend,2015,Plateado,Nafta,5,Manual,1.6,Hatchback,65500.0,pesos,False,5 puertas,Antiguo
+2280000.0,Citroën,C4 Lounge,2014,Plateado,Nafta,4,Automática,1.6,Sedán,87000.0,pesos,False,4 puertas,Antiguo
+2100000.0,Volkswagen,Vento,2015,Plateado,Nafta,4,Manual,2.0,Sedán,54500.0,pesos,False,4 puertas,Antiguo
+1650000.0,Volkswagen,Up!,2018,Blanco,Nafta,5,Manual,1.0,Hatchback,79000.0,pesos,False,5 puertas,Seminuevo
+3590000.0,Renault,Duster Oroch,2019,Blanco,Nafta,4,Manual,1.6,SUV,87000.0,pesos,False,4 puertas,Moderno
+2150000.0,Ford,Focus III,2014,Plateado,Nafta,4,Manual,2.0,Sedán,57000.0,pesos,False,4 puertas,Antiguo
+3800000.0,Honda,HR-V,2015,Plateado,Nafta,5,Automática,1.8,SUV,92000.0,pesos,False,5 puertas,Antiguo
+1550000.0,Volkswagen,Gol,2012,Negro,Nafta,5,Manual,1.4,Hatchback,102000.0,pesos,False,5 puertas,Antiguo
+1595000.0,Renault,Clio,2014,Blanco,Nafta,3,Manual,1.2,Hatchback,85000.0,pesos,False,2-3 puertas,Antiguo
+4700000.0,Jeep,Renegade,2017,Gris,Nafta,5,Manual,1.8,SUV,52000.0,pesos,False,5 puertas,Seminuevo
+2800000.0,Peugeot,2008,2016,Gris,Nafta,5,Manual,1.6,SUV,127000.0,pesos,False,5 puertas,Seminuevo
+42900.0,Hyundai,H1,2015,Gris,Diésel,4,Automática,2.5,Monovolumen,8900.0,dólares,True,4 puertas,Antiguo
+7500000.0,Volkswagen,Vento,2017,Gris,Nafta,4,Manual,2.0,Sedán,54000.0,pesos,False,4 puertas,Seminuevo
+6300000.0,Honda,CR-V,2016,Negro,Nafta,5,Automática,2.4,SUV,126000.0,pesos,False,5 puertas,Seminuevo
+3450000.0,Fiat,Palio,2016,Marrón,Nafta,5,Manual,1.6,Rural,59000.0,pesos,False,5 puertas,Seminuevo
+9500500.0,Ford,Ranger,2018,Gris,Diésel,4,Automática,3.2,Pick-Up,70000.0,pesos,False,4 puertas,Seminuevo
+3890000.0,Chevrolet,Cruze,2014,Azul,Nafta,5,Automática,1.8,Hatchback,31000.0,pesos,False,5 puertas,Antiguo
+4200000.0,Peugeot,2008,2017,Blanco,Nafta,5,Manual,1.6,SUV,78000.0,pesos,False,5 puertas,Seminuevo
+6500000.0,Volkswagen,Amarok,2016,Negro,Diésel,4,Automática,2.0,Pick-Up,129000.0,pesos,False,4 puertas,Seminuevo
+4289900.0,Peugeot,408,2018,Plateado,Diésel,4,Manual,1.6,Sedán,59000.0,pesos,False,4 puertas,Seminuevo
+12400000.0,Toyota,Hilux,2019,Gris,Diésel,4,Automática,2.8,Pick-Up,52000.0,pesos,False,4 puertas,Moderno
+4189900.0,Peugeot,408,2018,Plateado,Diésel,4,Manual,1.6,Sedán,59000.0,pesos,False,4 puertas,Seminuevo
+3650000.0,Peugeot,408,2016,Gris,Diésel,4,Manual,1.6,Sedán,115000.0,pesos,False,4 puertas,Seminuevo
+6300000.0,Honda,Civic,2017,Gris,Nafta,3,Automática,1.5,Hatchback,112000.0,pesos,False,2-3 puertas,Seminuevo
+6299000.0,Honda,Civic,2017,Gris,Nafta,3,Automática,1.5,Hatchback,112000.0,pesos,False,2-3 puertas,Seminuevo
+16000.0,Volkswagen,Golf,2016,Plateado,Nafta,5,Automática,1.4,Hatchback,126000.0,dólares,True,5 puertas,Seminuevo
+2700000.0,Renault,Sandero,2018,Negro,Nafta,5,Manual,1.6,Hatchback,44000.0,pesos,False,5 puertas,Seminuevo
+1975000.0,Fiat,Uno,2016,Blanco,Nafta,5,Manual,1.4,Hatchback,87000.0,pesos,False,5 puertas,Seminuevo
+3650000.0,Peugeot,408,2016,Gris,Diésel,4,Manual,1.6,Sedán,114000.0,pesos,False,4 puertas,Seminuevo
+1890000.0,Renault,Sandero,2014,Rojo,Nafta,5,Manual,1.6,Hatchback,107000.0,pesos,False,5 puertas,Antiguo
+6500000.0,Volkswagen,Amarok,2016,Negro,Diésel,4,Automática,2.0,Pick-Up,128900.0,pesos,False,4 puertas,Seminuevo
+5200000.0,Volkswagen,Polo,2019,Gris,Nafta,5,Automática,1.6,Hatchback,33444.0,pesos,False,5 puertas,Moderno
+4689900.0,Citroën,Jumper,2014,Blanco,Diésel,4,Manual,2.3,Furgón,139000.0,pesos,False,4 puertas,Antiguo
+115700.0,BMW,Serie M,2017,Gris,Nafta,2,Automática,3.0,Coupé,11000.0,dólares,True,2-3 puertas,Seminuevo
+3000000.0,Renault,Logan,2018,Dorado,Nafta,4,Manual,1.6,Sedán,42000.0,pesos,False,4 puertas,Seminuevo
+2700500.0,Fiat,Palio,2017,Gris,Nafta,5,Manual,1.4,Hatchback,37000.0,pesos,False,5 puertas,Seminuevo
+2000500.0,Ford,Focus II,2009,Gris,Nafta,4,Manual,2.0,Sedán,160000.0,pesos,False,4 puertas,Antiguo
+2000500.0,Renault,Clio,2014,Gris,Nafta,5,Manual,1.2,Hatchback,88000.0,pesos,False,5 puertas,Antiguo
+2000500.0,Peugeot,207,2012,Gris,Diésel,5,Manual,1.4,Hatchback,110000.0,pesos,False,5 puertas,Antiguo
+4429800.0,Chevrolet,Cruze II,2018,Plateado,Nafta,4,Manual,1.4,Sedán,63000.0,pesos,False,4 puertas,Seminuevo
+2450500.0,Volkswagen,Up!,2014,Plateado,Nafta,3,Manual,1.0,Hatchback,88000.0,pesos,False,2-3 puertas,Antiguo
+5849000.0,Volkswagen,Amarok,2015,Gris,Diésel,4,Manual,2.0,Pick-Up,138468.0,pesos,False,4 puertas,Antiguo
+1650000.0,Chevrolet,Aveo,2011,Blanco,Nafta,4,Manual,1.6,Sedán,153000.0,pesos,False,4 puertas,Antiguo
+2450500.0,Volkswagen,Up!,2014,Plateado,Nafta,3,Manual,1.0,Hatchback,95000.0,pesos,False,2-3 puertas,Antiguo
+5029000.0,Renault,Captur,2021,Plateado,Nafta,5,Manual,2.0,SUV,102000.0,pesos,False,5 puertas,Moderno
+5200000.0,Volkswagen,Polo,2019,Gris,Nafta,5,Automática,1.6,Hatchback,33500.0,pesos,False,5 puertas,Moderno
+1850000.0,Chevrolet,Celta,2012,Rojo,Nafta,3,Manual,1.4,Hatchback,85000.0,pesos,False,2-3 puertas,Antiguo
+2849900.0,Volkswagen,Gol Trend,2017,Azul,Nafta,3,Manual,1.6,Hatchback,45000.0,pesos,False,2-3 puertas,Seminuevo
+3489900.0,Volkswagen,Gol Trend,2017,Blanco,Nafta,5,Manual,1.6,Hatchback,39000.0,pesos,False,5 puertas,Seminuevo
+3350000.0,Ford,Ecosport,2016,Blanco,Nafta,5,Manual,1.6,SUV,108000.0,pesos,False,5 puertas,Seminuevo
+8489900.0,Volkswagen,Passat,2017,Blanco,Nafta,4,Automática,2.0,Sedán,59000.0,pesos,False,4 puertas,Seminuevo
+3889900.0,Volkswagen,Polo,2018,Azul,Nafta,5,Automática,1.6,Hatchback,79000.0,pesos,False,5 puertas,Seminuevo
+3650000.0,Chevrolet,Prisma,2018,Plateado,Nafta,4,Automática,1.4,Sedán,38000.0,pesos,False,4 puertas,Seminuevo
+2589900.0,Peugeot,208,2014,Gris,Nafta,5,Manual,1.5,Hatchback,79000.0,pesos,False,5 puertas,Antiguo
+3899900.0,Peugeot,2008,2017,Gris,Nafta,5,Manual,1.6,SUV,68000.0,pesos,False,5 puertas,Seminuevo
+3689900.0,Nissan,Versa,2019,Blanco,Nafta,4,Automática,1.6,Sedán,50000.0,pesos,False,4 puertas,Moderno
+5100000.0,Volkswagen,Golf,2016,Gris,Nafta,5,Automática,1.4,Hatchback,115000.0,pesos,False,5 puertas,Seminuevo
+5489900.0,Jeep,Renegade,2018,Verde,Nafta,5,Automática,1.8,SUV,69000.0,pesos,False,5 puertas,Seminuevo
+4190000.0,Ford,Focus III,2016,Gris,Nafta,5,Manual,2.0,Hatchback,56000.0,pesos,False,5 puertas,Seminuevo
+8989900.0,Ford,Ranger,2020,Gris,Diésel,4,Automática,3.2,Pick-Up,14000.0,pesos,False,4 puertas,Moderno
+6489900.0,Ford,Ranger,2015,Blanco,Diésel,4,Automática,3.2,Pick-Up,169000.0,pesos,False,4 puertas,Antiguo
+7289900.0,Ford,Mondeo,2018,Gris,Nafta,4,Automática,2.0,Sedán,60000.0,pesos,False,4 puertas,Seminuevo
+2789900.0,Fiat,Fiorino,2016,Blanco,Nafta,3,Manual,1.4,Furgón,61000.0,pesos,False,2-3 puertas,Seminuevo
+2489900.0,Fiat,Qubo,2014,Rojo,Nafta/GNC,5,Manual,1.4,Monovolumen,118000.0,pesos,False,5 puertas,Antiguo
+6700000.0,Audi,Q5,2013,Blanco,Nafta,5,Automática,2.0,SUV,153000.0,pesos,False,5 puertas,Antiguo
+3890000.0,Chevrolet,Cruze,2014,Gris,Nafta,4,Automática,1.8,Sedán,31000.0,pesos,False,4 puertas,Antiguo
+5780000.0,Baic,X55,2019,Negro,Nafta,5,Manual,1.5,SUV,38800.0,pesos,False,5 puertas,Moderno
+4400000.0,Toyota,Corolla,2016,Blanco,Nafta,4,Manual,1.8,Sedán,75000.0,pesos,False,4 puertas,Seminuevo
+52900.0,Toyota,Hilux,2022,Blanco,Diésel,4,Automática,TOYOTA 2.8,Pick-Up,1000.0,dólares,True,4 puertas,Moderno
+2158000.0,Chevrolet,Classic,2014,Plateado,Nafta/GNC,4,Manual,1.4,Sedán,63000.0,pesos,False,4 puertas,Antiguo
+2200000.0,Renault,Kangoo,2013,Plateado,Nafta,3,Manual,1.6,Furgón,88000.0,pesos,False,2-3 puertas,Antiguo
+2189900.0,Citroën,C4,2014,Blanco,Nafta,5,Manual,1.6,Hatchback,79000.0,pesos,False,5 puertas,Antiguo
+3689900.0,Volkswagen,Polo,2017,Dorado,Nafta,4,Automática,1.6,Hatchback,45000.0,pesos,False,4 puertas,Seminuevo
+17500.0,Mercedes-Benz,Clase A,2013,Negro,Nafta,5,Manual,1.6,Hatchback,115000.0,dólares,True,5 puertas,Antiguo
+3689900.0,Volkswagen,Polo,2017,Dorado,Nafta,5,Automática,1.6,Hatchback,45000.0,pesos,False,5 puertas,Seminuevo
+4690000.0,Volkswagen,Vento,2016,Negro,Nafta/GNC,4,Automática,2.5,Sedán,172000.0,pesos,False,4 puertas,Seminuevo
+8990000.0,Dodge,Journey,2018,Negro,Nafta,5,Manual,3.6,SUV,59900.0,pesos,False,5 puertas,Seminuevo
+4890000.0,Chevrolet,Tracker,2017,Gris,Nafta,5,Automática,1.8,SUV,41000.0,pesos,False,5 puertas,Seminuevo
+3200000.0,Peugeot,Partner Patagónica,2015,Blanco,Nafta,4,Manual,1.6,Monovolumen,91000.0,pesos,False,4 puertas,Antiguo
+2500000.0,Fiat,500,2012,Negro,Nafta,3,Manual,1.4,Hatchback,79000.0,pesos,False,2-3 puertas,Antiguo
+2950000.0,Fiat,500,2013,Marrón,Nafta,3,Manual,1.4,Hatchback,81262.0,pesos,False,2-3 puertas,Antiguo
+6290000.0,Honda,HR-V,2016,Violeta,Nafta,5,Automática,1.8,SUV,60000.0,pesos,False,5 puertas,Seminuevo
+3900000.0,Renault,Sandero Stepway,2020,Blanco,Nafta,5,Automática,1.6,Hatchback,62850.0,pesos,False,5 puertas,Moderno
+7880000.0,Hyundai,Santa Fe,2017,Gris,Nafta,5,Manual,2.4,SUV,90000.0,pesos,False,5 puertas,Seminuevo
+10900000.0,Volkswagen,Tiguan Allspace,2021,Gris,Nafta,5,Automática,1.4,SUV,48711.0,pesos,False,5 puertas,Moderno
+1750000.0,Ford,Ka,2013,Gris,Nafta,3,Manual,1.0,Hatchback,70000.0,pesos,False,2-3 puertas,Antiguo
+4250000.0,Renault,Duster,2017,Blanco,Nafta,5,Manual,1.6,SUV,60000.0,pesos,False,5 puertas,Seminuevo
+3520000.0,Peugeot,Partner,2016,Gris,Diésel,4,Manual,1.6,Furgón,74000.0,pesos,False,4 puertas,Seminuevo
+9450000.0,Volkswagen,Amarok,2019,Azul,Diésel,4,Automática,2.0,Pick-Up,69000.0,pesos,False,4 puertas,Moderno
+3650000.0,Citroën,C-Elysée,2019,Azul,Diésel,4,Manual,1.6,Sedán,53000.0,pesos,False,4 puertas,Moderno
+4779900.0,Renault,Duster Oroch,2019,Blanco,Nafta,4,Manual,1.6,SUV,60000.0,pesos,False,4 puertas,Moderno
+3490000.0,Fiat,Argo,2019,Gris,Nafta,5,Manual,1.3,Hatchback,18000.0,pesos,False,5 puertas,Moderno
+3200000.0,Nissan,Sentra,2014,Negro,Nafta,4,Automática,2.0,Sedán,96000.0,pesos,False,4 puertas,Antiguo
+3490000.0,Fiat,Cronos,2019,Blanco,Nafta,4,Manual,1.8,Sedán,86000.0,pesos,False,4 puertas,Moderno
+2689900.0,Peugeot,408,2013,Gris,Diésel,4,Manual,1.6,Sedán,89000.0,pesos,False,4 puertas,Antiguo
+3489900.0,Chevrolet,Spin,2016,Gris,Nafta/GNC,5,Manual,1.8,Monovolumen,98000.0,pesos,False,5 puertas,Seminuevo
+5389900.0,Nissan,Kicks,2018,Plateado,Nafta,5,Automática,1.6,Hatchback,59000.0,pesos,False,5 puertas,Seminuevo
+3348000.0,Citroën,Aircross,2017,Gris,Nafta,5,Manual,1.5,Hatchback,61389.0,pesos,False,5 puertas,Seminuevo
+3402000.0,Chevrolet,Cruze,2014,Gris,Nafta,4,Manual,1.8,Sedán,61389.0,pesos,False,4 puertas,Antiguo
+3990000.0,Volkswagen,Suran Cross,2016,Gris,Nafta,5,Manual,1.6,Monovolumen,39000.0,pesos,False,5 puertas,Seminuevo
+16500.0,Honda,CR-V,2010,Celeste,Nafta,5,Automática,2.4,SUV,138000.0,dólares,True,5 puertas,Antiguo
+4589900.0,Volkswagen,Saveiro,2020,Blanco,Nafta,2,Manual,1.6,Pick-Up,35000.0,pesos,False,2-3 puertas,Moderno
+3539000.0,Honda,Fit,2013,Gris,Nafta,5,Manual,1.5,Hatchback,110000.0,pesos,False,5 puertas,Antiguo
+3726000.0,Ford,Focus III,2017,Gris,Nafta,5,Manual,1.6,Hatchback,56100.0,pesos,False,5 puertas,Seminuevo
+3700000.0,Ford,Fiesta Kinetic Design,2017,Celeste,Nafta,5,Manual,1.6,Hatchback,43000.0,pesos,False,5 puertas,Seminuevo
+5900000.0,Fiat,Toro,2017,Rojo,Diésel,4,Automática,2.0,Pick-Up,118000.0,pesos,False,4 puertas,Seminuevo
+1750000.0,Volkswagen,Gol Trend,2009,Plateado,Nafta,5,Manual,1.6,Hatchback,119000.0,pesos,False,5 puertas,Antiguo
+16000.0,BMW,X5,2000,,Nafta,5,Manual,4.4,SUV,132000.0,dólares,True,5 puertas,Antiguo
+3769200.0,Ford,Ecosport,2015,Plateado,Nafta,5,Manual,1.6,SUV,51834.0,pesos,False,5 puertas,Antiguo
+2930000.0,Toyota,Corolla,2011,Gris,Nafta,4,Automática,1.8,Sedán,167000.0,pesos,False,4 puertas,Antiguo
+1900000.0,Chevrolet,Celta,2012,Rojo,Nafta,3,Manual,1.4,Hatchback,101000.0,pesos,False,2-3 puertas,Antiguo
+95000.0,BMW,Serie 4,2022,Negro,Nafta,2,Automática,2.0,Coupé,21000.0,dólares,True,2-3 puertas,Moderno
+3100000.0,Chevrolet,Onix,2018,Gris,Nafta/GNC,5,Manual,1.4,Hatchback,62300.0,pesos,False,5 puertas,Seminuevo
+3780000.0,Ford,Fiesta Kinetic Design,2017,Gris,Nafta,5,Manual,1.6,Hatchback,44607.0,pesos,False,5 puertas,Seminuevo
+2850000.0,Peugeot,308,2012,Azul,Nafta,5,Manual,2.0,Hatchback,130000.0,pesos,False,5 puertas,Antiguo
+2500000.0,Citroën,C3 Picasso,2012,Blanco,Nafta,5,Manual,1.6,Hatchback,112000.0,pesos,False,5 puertas,Antiguo
+1900000.0,Fiat,Palio,2011,Gris,Nafta,5,Manual,1.6,Rural,190000.0,pesos,False,5 puertas,Antiguo
+47700.0,Toyota,SW4,2020,Gris,Diésel,5,Automática,2.8,SUV,71000.0,dólares,True,5 puertas,Moderno
+64900.0,RAM,1500,2022,Rojo,Nafta,4,Automática,5.7,Pick-Up,18000.0,dólares,True,4 puertas,Moderno
+7970000.0,Volkswagen,Taos,2022,Gris,Nafta,5,Automática,1.4,SUV,1111.0,pesos,False,5 puertas,Moderno
+6590000.0,Volkswagen,T-Cross,2019,Gris,Nafta,5,Automática,1.6,SUV,23000.0,pesos,False,5 puertas,Moderno
+4089900.0,Ford,Focus III,2017,Azul,Nafta,4,Manual,2.0,Sedán,79000.0,pesos,False,4 puertas,Seminuevo
+4989900.0,Ford,Ecosport,2020,Blanco,Nafta,5,Automática,1.5,SUV,39000.0,pesos,False,5 puertas,Moderno
+2649900.0,Ford,Fiesta Kinetic Design,2013,Gris,Nafta,5,Manual,1.6,Hatchback,79000.0,pesos,False,5 puertas,Antiguo
+8459900.0,Volkswagen,Passat,2017,Blanco,Nafta,4,Automática,2.0,Sedán,59000.0,pesos,False,4 puertas,Seminuevo
+2350000.0,Fiat,Palio,2015,Negro,Nafta/GNC,5,Manual,1.4,Hatchback,64000.0,pesos,False,5 puertas,Antiguo
+7890000.0,Hyundai,Santa Fe,2017,Gris,Nafta,5,Manual,2.4,SUV,90000.0,pesos,False,5 puertas,Seminuevo
+5990000.0,Jeep,Renegade,2018,Rojo,Nafta,5,Automática,1.8,SUV,57000.0,pesos,False,5 puertas,Seminuevo
+12500.0,BMW,Serie 1,2010,Plateado,Nafta,3,Manual,2.0,Hatchback,125000.0,dólares,True,2-3 puertas,Antiguo
+6300000.0,Toyota,Corolla,2018,,Nafta,4,Automática,1.8,Sedán,16500.0,pesos,False,4 puertas,Seminuevo
+7489000.0,Volkswagen,Amarok,2017,Blanco,Diésel,2,Manual,2.0,Pick-Up,115000.0,pesos,False,2-3 puertas,Seminuevo
+4400000.0,Citroën,C4 Cactus,2018,Violeta,Nafta,5,Automática,1.2,SUV,46000.0,pesos,False,5 puertas,Seminuevo
+2510000.0,Renault,Sandero,2019,Negro,Nafta,5,Manual,1.6,Hatchback,58000.0,pesos,False,5 puertas,Moderno
+9300000.0,Ford,Territory,2021,Blanco,Nafta,5,Automática,1.5,SUV,15000.0,pesos,False,5 puertas,Moderno
+3499900.0,Chevrolet,Onix,2017,Rojo,Nafta/GNC,5,Manual,1.4,Hatchback,60000.0,pesos,False,5 puertas,Seminuevo
+2900000.0,Volkswagen,Voyage,2018,Azul,Nafta,4,Manual,1.6,Sedán,38000.0,pesos,False,4 puertas,Seminuevo
+5900000.0,Toyota,Yaris,2020,Blanco,Nafta,5,Manual,1.5,Hatchback,12000.0,pesos,False,5 puertas,Moderno
+3459900.0,Volkswagen,Gol Trend,2017,Blanco,Nafta,5,Manual,1.6,Hatchback,39000.0,pesos,False,5 puertas,Seminuevo
+3600000.0,Renault,Duster,2016,Blanco,Nafta,5,Manual,1.6,SUV,76000.0,pesos,False,5 puertas,Seminuevo
+3799000.0,Peugeot,208,2017,Gris,Nafta,5,Manual,1.6,Hatchback,58000.0,pesos,False,5 puertas,Seminuevo
+4250000.0,Renault,Duster,2015,Negro,Nafta/GNC,5,Manual,2.0,SUV,89400.0,pesos,False,5 puertas,Antiguo
+2880000.0,Ford,Fiesta Kinetic Design,2015,Negro,Nafta,5,Manual,1.6,Hatchback,89800.0,pesos,False,5 puertas,Antiguo
+2200000.0,Honda,Fit,2011,Negro,Nafta,5,Manual,1.4,Hatchback,137000.0,pesos,False,5 puertas,Antiguo
+6490000.0,Mitsubishi,L200,2016,Gris,Diésel,4,Manual,3.2,Pick-Up,181800.0,pesos,False,4 puertas,Seminuevo
+7190000.0,Citroën,C4 Spacetourer,2019,Blanco,Nafta,5,Automática,1.6,Monovolumen,60000.0,pesos,False,5 puertas,Moderno
+4589900.0,Volkswagen,Saveiro,2020,Blanco,Nafta,2,Manual,1.6,Pick-Up,37000.0,pesos,False,2-3 puertas,Moderno
+3489900.0,Citroën,DS4,2013,Blanco,Nafta,5,Automática,1.6,Hatchback,79100.0,pesos,False,5 puertas,Antiguo
+8600000.0,Toyota,Hilux,2017,Blanco,Diésel,4,Automática,2.8,Pick-Up,170000.0,pesos,False,4 puertas,Seminuevo
+10599.0,Mercedes-Benz,Clase C,2008,Plateado,Nafta,4,Automática,2.2,Sedán,250000.0,dólares,True,4 puertas,Antiguo
+7950000.0,Nissan,Sentra,2020,Blanco,Nafta,4,Automática,2.0,Sedán,30000.0,pesos,False,4 puertas,Moderno
+28500.0,Peugeot,308,2017,Azul,Nafta,5,Manual,1.6,Hatchback,42000.0,dólares,True,5 puertas,Seminuevo
+3990000.0,Peugeot,Expert,2014,Blanco,Diésel,3,Manual,2.0,Monovolumen,130000.0,pesos,False,2-3 puertas,Antiguo
+3490000.0,Ford,Ecosport,2015,Plateado,Nafta,5,Manual,1.6,SUV,51000.0,pesos,False,5 puertas,Antiguo
+3564000.0,Honda,Fit,2013,Blanco,Nafta,5,Manual,1.5,Hatchback,82012.0,pesos,False,5 puertas,Antiguo
+2890000.0,Peugeot,408,2013,,Nafta,4,Manual,2.0,Sedán,129400.0,pesos,False,4 puertas,Antiguo
+3449900.0,Volkswagen,Vento,2011,Gris,Nafta,4,Automática,2.5,Sedán,89000.0,pesos,False,4 puertas,Antiguo
+3789900.0,Volkswagen,Polo,2018,Gris,Nafta,5,Automática,1.6,Hatchback,109000.0,pesos,False,5 puertas,Seminuevo
+34990.0,Mercedes-Benz,Clase GLA,2015,Negro,Nafta,5,Automática,1.6,SUV,86000.0,dólares,True,5 puertas,Antiguo
+7899900.0,Volkswagen,Amarok,2018,Blanco,Diésel,4,Manual,2.0,Pick-Up,79000.0,pesos,False,4 puertas,Seminuevo
+3150000.0,Honda,Fit,2013,Blanco,Nafta,5,Manual,1.5,Hatchback,82000.0,pesos,False,5 puertas,Antiguo
+2950000.0,Toyota,Etios,2017,Blanco,Nafta,5,Manual,1.5,Hatchback,84000.0,pesos,False,5 puertas,Seminuevo
+4459900.0,Renault,Duster Oroch,2019,Blanco,Nafta,4,Manual,1.6,SUV,62000.0,pesos,False,4 puertas,Moderno
+3150000.0,Chevrolet,Cruze,2014,Plateado,Nafta,4,Manual,1.8,Sedán,61000.0,pesos,False,4 puertas,Antiguo
+13499.0,Volkswagen,Vento,2012,Plateado,Nafta,4,Automática,2.0,Sedán,196000.0,dólares,True,4 puertas,Antiguo
+3485000.0,Volkswagen,Polo,2017,Gris,Nafta,4,Manual,1.6,Hatchback,49000.0,pesos,False,4 puertas,Seminuevo
+3189900.0,Renault,Kwid,2020,Rojo,Nafta,5,Manual,1.0,Hatchback,39000.0,pesos,False,5 puertas,Moderno
+3289900.0,Renault,Mégane III,2016,Azul,Nafta,4,Manual,1.6,Hatchback,69000.0,pesos,False,4 puertas,Seminuevo
+12490000.0,Toyota,Corolla Cross,2022,Negro,Híbrido/Nafta,5,Automática,1.8,SUV,2000.0,pesos,False,5 puertas,Moderno
+2689900.0,Peugeot,308,2012,Blanco,Nafta,5,Manual,1.6,Hatchback,79000.0,pesos,False,5 puertas,Antiguo
+35499.0,Toyota,Hilux,2020,Plateado,Diésel,4,Automática,2.8,Pick-Up,57700.0,dólares,True,4 puertas,Moderno
+3489900.0,Hyundai,Tucson,2011,Plateado,Nafta,5,Manual,2.0,SUV,137000.0,pesos,False,5 puertas,Antiguo
+3589900.0,Ford,Focus III,2015,Blanco,Nafta,5,Automática,2.0,Hatchback,79000.0,pesos,False,5 puertas,Antiguo
+2989900.0,Fiat,500,2014,Azul,Nafta,3,Manual,1.4,Hatchback,69000.0,pesos,False,2-3 puertas,Antiguo
+13949900.0,Chevrolet,Trailblazer,2021,Gris,Diésel,5,Automática,2.8,SUV,23000.0,pesos,False,5 puertas,Moderno
+3189900.0,Chevrolet,Onix,2016,Rojo,Nafta/GNC,5,Automática,1.4,Hatchback,60000.0,pesos,False,5 puertas,Seminuevo
+2500000.0,Subaru,XV,2011,Blanco,Nafta,5,Automática,2.0,Hatchback,204000.0,pesos,False,5 puertas,Antiguo
+1760000.0,Fiat,Uno,2010,Rojo,Nafta,5,Manual,,,128000.0,pesos,False,5 puertas,Antiguo
+12489000.0,Toyota,Hilux,2019,Blanco,Diésel,4,Automática,2.8,Pick-Up,64000.0,pesos,False,4 puertas,Moderno
+5889000.0,Jeep,Renegade,2017,Gris,Nafta,5,Automática,1.8,SUV,62000.0,pesos,False,5 puertas,Seminuevo
+3700000.0,Toyota,RAV4,2010,Negro,Nafta,5,Automática,2.4,SUV,98000.0,pesos,False,5 puertas,Antiguo
+3089900.0,Chevrolet,Prisma,2017,Negro,Nafta/GNC,4,Manual,1.4,Sedán,69000.0,pesos,False,4 puertas,Seminuevo
+6489900.0,Audi,A1,2016,Gris,Nafta,3,Automática,1.4,Hatchback,46000.0,pesos,False,2-3 puertas,Seminuevo
+4389900.0,Audi,A3 Sportback,2011,Blanco,Nafta,5,Automática,2.0,Hatchback,89000.0,pesos,False,5 puertas,Antiguo
+2800000.0,Peugeot,308,2016,Blanco,Nafta,5,Manual,1.6,Hatchback,161000.0,pesos,False,5 puertas,Seminuevo
+4630000.0,Peugeot,208,2022,Negro,Nafta,5,Manual,1.6,Hatchback,500.0,pesos,False,5 puertas,Moderno
+26990.0,Toyota,SW4,2011,Negro,Diésel,5,Manual,3.0 TD,SUV,140000.0,dólares,True,5 puertas,Antiguo
+8000.0,Volkswagen,Gol Trend,2013,Gris,Nafta,5,Manual,1.6,Hatchback,130000.0,dólares,True,5 puertas,Antiguo
+3989900.0,Audi,A4,2011,Gris,Nafta,4,Automática,2.0,Sedán,99100.0,pesos,False,4 puertas,Antiguo
+3050000.0,Renault,Logan,2016,,Nafta,4,Manual,1.6,Sedán,37300.0,pesos,False,4 puertas,Seminuevo
+7150000.0,Honda,HR-V,2017,Blanco,Nafta,5,Automática,1.8,SUV,77000.0,pesos,False,5 puertas,Seminuevo
+3450500.0,Volkswagen,Suran,2015,Plateado,Nafta,5,Manual,1.6,Monovolumen,65000.0,pesos,False,5 puertas,Antiguo
+3500000.0,Ford,Fiesta Kinetic Design,2017,Plateado,Nafta,5,Manual,1.6,Hatchback,44000.0,pesos,False,5 puertas,Seminuevo
+8500000.0,Volkswagen,Amarok,2019,Dorado,Diésel,4,Automática,2.0,Pick-Up,88000.0,pesos,False,4 puertas,Moderno
+1690000.0,Chevrolet,Celta,2013,,Nafta,3,Manual,1.4,Hatchback,109000.0,pesos,False,2-3 puertas,Antiguo
+2750000.0,Peugeot,408,2012,Gris,Nafta,4,Automática,1.6,Sedán,95000.0,pesos,False,4 puertas,Antiguo
+10500000.0,Peugeot,3008,2020,Gris,Nafta,5,Automática,1.6,SUV,45800.0,pesos,False,5 puertas,Moderno
+3250000.0,Chevrolet,Onix,2017,Negro,Nafta,5,Manual,1.4,Hatchback,112000.0,pesos,False,5 puertas,Seminuevo
+2649900.0,Ford,Fiesta Kinetic Design,2013,Violeta,Nafta,5,Manual,1.6,Hatchback,79000.0,pesos,False,5 puertas,Antiguo
+11900000.0,Toyota,Hilux,2019,Gris,Diésel,4,Automática,2.8,Pick-Up,51600.0,pesos,False,4 puertas,Moderno
+6690000.0,Toyota,Corolla,2019,Marrón,Nafta,4,Automática,1.8,Sedán,49000.0,pesos,False,4 puertas,Moderno
+10900000.0,Volkswagen,Tiguan Allspace,2021,Gris,Nafta,5,Automática,1.4,SUV,48700.0,pesos,False,5 puertas,Moderno
+5099999.0,Volkswagen,Saveiro,2019,Gris,Nafta,2,Manual,1.6,Pick-Up,86000.0,pesos,False,2-3 puertas,Moderno
+3290000.0,Citroën,C3,2017,Blanco,Nafta,5,Manual,1.5,Hatchback,96400.0,pesos,False,5 puertas,Seminuevo
+5390000.0,Ford,Focus III,2017,Rojo,Nafta,5,Automática,2.0,Hatchback,26000.0,pesos,False,5 puertas,Seminuevo
+2550000.0,Citroën,C3,2014,Blanco,Nafta,5,Manual,1.6,Hatchback,119000.0,pesos,False,5 puertas,Antiguo
+2990000.0,Peugeot,308,2014,Blanco,Nafta,5,Manual,1.6,Hatchback,74000.0,pesos,False,5 puertas,Antiguo
+3300000.0,Volkswagen,Gol Trend,2018,Gris,Nafta,5,Manual,1.6,Hatchback,55000.0,pesos,False,5 puertas,Seminuevo
+4690000.0,Chevrolet,Tracker,2017,Gris,Nafta,5,Automática,1.8,SUV,41000.0,pesos,False,5 puertas,Seminuevo
+5099999.0,Renault,Duster,2019,Plateado,Nafta,5,Manual,1.6,SUV,59000.0,pesos,False,5 puertas,Moderno
+3299999.0,Volkswagen,Gol Trend,2018,Gris,Nafta,5,Manual,1.6,Hatchback,55000.0,pesos,False,5 puertas,Seminuevo
+11850000.0,Ford,Ranger,2021,Gris,Diésel,4,Automática,3.2,Pick-Up,61000.0,pesos,False,4 puertas,Moderno
+4900000.0,Chevrolet,S10,2016,Blanco,Diésel,4,Manual,2.8,Pick-Up,152000.0,pesos,False,4 puertas,Seminuevo
+7300000.0,Toyota,Corolla,2021,Negro,Nafta,4,Automática,1.8,Sedán,29200.0,pesos,False,4 puertas,Moderno
+3900000.0,Renault,Sandero,2020,Blanco,Nafta,5,Automática,1.6,Hatchback,62400.0,pesos,False,5 puertas,Moderno
+8500000.0,Peugeot,5008,2018,Gris,Nafta,5,Manual,1.6,Monovolumen,52000.0,pesos,False,5 puertas,Seminuevo
+14500.0,Mercedes-Benz,Clase C,2009,Azul,Nafta,4,Automática,3.0,Sedán,105000.0,dólares,True,4 puertas,Antiguo
+43990.0,Mercedes-Benz,Clase GLA,2017,Gris,Nafta,5,Automática,1.6,SUV,60000.0,dólares,True,5 puertas,Seminuevo
+4000000.0,Ford,Fiesta Kinetic Design,2019,Plateado,Nafta/GNC,5,Manual,1.6,Hatchback,38000.0,pesos,False,5 puertas,Moderno
+3000000.0,Volkswagen,Up!,2016,Gris,Nafta,3,Manual,1.0,Hatchback,25000.0,pesos,False,2-3 puertas,Seminuevo
+77500.0,RAM,1500,2022,Gris,Nafta,4,Automática,5.7,Pick-Up,8000.0,dólares,True,4 puertas,Moderno
+7390000.0,Jeep,Renegade,2020,Blanco,Nafta,5,Automática,1.8,SUV,40000.0,pesos,False,5 puertas,Moderno
+89990.0,BMW,Serie 2,2021,Celeste,Nafta,2,Automática,3.0,Coupé,2500.0,dólares,True,2-3 puertas,Moderno
+8500000.0,Volkswagen,Vento,2018,Blanco,Nafta,4,Manual,2.0,Sedán,44000.0,pesos,False,4 puertas,Seminuevo
+33999.0,Volkswagen,Golf,2016,Blanco,Nafta,5,Automática,2.0,Hatchback,41100.0,dólares,True,5 puertas,Seminuevo
+5480000.0,BMW,Serie 3,2009,Gris,Nafta,2,Manual,2.5,Coupé,79700.0,pesos,False,2-3 puertas,Antiguo
+4400000.0,Citroën,C4 Lounge,2018,Blanco,Diésel,4,Manual,1.6,Sedán,48000.0,pesos,False,4 puertas,Seminuevo
+8250000.0,Volkswagen,Amarok,2018,Plateado,Diésel,4,Automática,2.0,Pick-Up,50000.0,pesos,False,4 puertas,Seminuevo
+7500000.0,Volkswagen,Sharan,2014,,Nafta,5,Automática,2.0,Monovolumen,66000.0,pesos,False,5 puertas,Antiguo
+5800000.0,Volkswagen,Vento,2015,Blanco,Nafta,4,Automática,2.5,Sedán,98000.0,pesos,False,4 puertas,Antiguo
+2750000.0,Citroën,DS3,2012,,Nafta,3,Manual,1.6,Hatchback,95000.0,pesos,False,2-3 puertas,Antiguo
+2700000.0,Chevrolet,Prisma,2013,Celeste,Nafta,4,Manual,1.4,Sedán,64000.0,pesos,False,4 puertas,Antiguo
+9250000.0,Mercedes-Benz,Sprinter,2018,Blanco,Diésel,2,Manual,2.1,Minivan,242000.0,pesos,False,2-3 puertas,Seminuevo
+2440000.0,Renault,Fluence,2013,Dorado,Nafta,4,Manual,1.6,Sedán,45000.0,pesos,False,4 puertas,Antiguo
+2189900.0,Renault,Clio,2016,Gris,Nafta,5,Manual,1.2,Hatchback,89100.0,pesos,False,5 puertas,Seminuevo
+2977000.0,Toyota,Etios,2017,Blanco,Nafta,5,Manual,1.5,Hatchback,85400.0,pesos,False,5 puertas,Seminuevo
+26990.0,Volkswagen,Polo,2021,Blanco,Nafta,5,Automática,1.4,Hatchback,10900.0,dólares,True,5 puertas,Moderno
+3150000.0,Ford,Ranger,2007,Blanco,Diésel,2,Manual,3.0,Pick-Up,178000.0,pesos,False,2-3 puertas,Antiguo
+3000000.0,Volkswagen,Gol Trend,2016,Blanco,Nafta,5,Manual,1.6,Hatchback,96133.0,pesos,False,5 puertas,Seminuevo
+3000000.0,Citroën,C4 Lounge,2016,Gris,Nafta,4,Automática,1.6,Sedán,76916.0,pesos,False,4 puertas,Seminuevo
+6000000.0,Fiat,Toro,2017,Plateado,Diésel,4,Automática,2.0,Pick-Up,108933.0,pesos,False,4 puertas,Seminuevo
+3300000.0,Chery,Tiggo 3,2017,Gris,Nafta,5,Manual,1.6,SUV,71239.0,pesos,False,5 puertas,Seminuevo
+2600000.0,Renault,Fluence,2016,Blanco,Nafta,4,Manual,1.6,Sedán,98700.0,pesos,False,4 puertas,Seminuevo
+8700000.0,Citroën,Jumpy,2022,,Diésel,3,Manual,1.6,Furgón,1000.0,pesos,False,2-3 puertas,Moderno
+3280000.0,Ford,Ka,2018,Rojo,Nafta,5,Manual,1.5,Hatchback,37000.0,pesos,False,5 puertas,Seminuevo
+4690000.0,Renault,Kangoo,2021,Gris,Nafta,3,Manual,1.6,Furgón,23000.0,pesos,False,2-3 puertas,Moderno
+1895000.0,Suzuki,Swift,2009,Gris,Nafta,5,Manual,1.5,Hatchback,190000.0,pesos,False,5 puertas,Antiguo
+4350000.0,Ford,Focus III,2017,Blanco,Nafta,5,Automática,2.0,Hatchback,44500.0,pesos,False,5 puertas,Seminuevo
+11200000.0,Toyota,Hilux,2021,Gris,Diésel,4,Automática,2.8,Pick-Up,28000.0,pesos,False,4 puertas,Moderno
+11890000.0,Volkswagen,Taos,2022,Gris,Nafta,5,Automática,1.4,SUV,1011.0,pesos,False,5 puertas,Moderno
+4200000.0,Renault,Sandero,2020,Gris,Nafta,5,Manual,1.6,Hatchback,22000.0,pesos,False,5 puertas,Moderno
+5890000.0,Hyundai,Creta,2019,Blanco,Nafta,5,Automática,1.6,SUV,55000.0,pesos,False,5 puertas,Moderno
+4200000.0,Ford,Focus III,2018,Blanco,Nafta,4,Manual,1.6,Sedán,46000.0,pesos,False,4 puertas,Seminuevo
+8990000.0,Dodge,Journey,2018,Negro,Nafta,5,Manual,3.6,SUV,60000.0,pesos,False,5 puertas,Seminuevo
+3000000.0,BMW,Serie 1,2008,Gris,Nafta,5,Manual,1.6,Hatchback,121000.0,pesos,False,5 puertas,Antiguo
+77500.0,RAM,1500,2022,Blanco,Nafta,4,Automática,5.7,Pick-Up,4700.0,dólares,True,4 puertas,Moderno
+4690000.0,Renault,Captur,2018,Naranja,Nafta,5,Manual,2.0,SUV,61000.0,pesos,False,5 puertas,Seminuevo
+11195000.0,Volkswagen,Golf,2019,Blanco,Nafta,5,Automática,2.0,Hatchback,58000.0,pesos,False,5 puertas,Moderno
+5990000.0,Jeep,Renegade,2018,Azul,Nafta,5,Automática,1.8,SUV,62000.0,pesos,False,5 puertas,Seminuevo
+5450500.0,Volkswagen,Amarok,2015,Blanco,Diésel,4,Manual,2.0,Pick-Up,115000.0,pesos,False,4 puertas,Antiguo
+16300.0,Ford,F-100,1997,Gris,Diésel,2,Manual,2.5,Pick-Up,335000.0,dólares,True,2-3 puertas,Antiguo
+6190000.0,Honda,Fit,2019,Blanco,Nafta,5,Automática,1.5,Hatchback,28000.0,pesos,False,5 puertas,Moderno
+7890000.0,Hyundai,Santa Fe,2017,Gris,Nafta,5,Automática,2.4,SUV,90000.0,pesos,False,5 puertas,Seminuevo
+9590000.0,Jeep,Compass,2020,Gris,Nafta,5,Manual,2.4,SUV,6000.0,pesos,False,5 puertas,Moderno
+36990.0,Toyota,Corolla,2022,Blanco,Híbrido/Nafta,4,Automática,1.8,Sedán,1111.0,dólares,True,4 puertas,Moderno
+10400000.0,Ford,Territory,2022,Dorado,Nafta,5,Automática,1.5,SUV,1000.0,pesos,False,5 puertas,Moderno
+1950000.0,Renault,Clio,2012,Negro,Nafta,5,Manual,1.2,Hatchback,122000.0,pesos,False,5 puertas,Antiguo
+14299000.0,Volkswagen,Amarok,2022,Blanco,Diésel,4,Automática,3.0,Pick-Up,500.0,pesos,False,4 puertas,Moderno
+26500.0,Fiat,500X,2019,Gris,Nafta,5,Automática,1.4,SUV,60900.0,dólares,True,5 puertas,Moderno
+4990000.0,Renault,Captur,2019,Blanco,Nafta,5,Automática,1.6,SUV,73000.0,pesos,False,5 puertas,Moderno
+5990000.0,Kia,Cerato,2020,Blanco,Nafta,4,Automática,2.0,Sedán,86000.0,pesos,False,4 puertas,Moderno
+2689000.0,Peugeot,208,2015,Blanco,Nafta,5,Manual,1.5,Hatchback,71000.0,pesos,False,5 puertas,Antiguo
+2700000.0,Renault,Kangoo,2011,Gris,Nafta,4,Automática,1.6,Monovolumen,39000.0,pesos,False,4 puertas,Antiguo
+13900.0,Kia,Soul,2016,Azul,Nafta,5,Automática,1.6,SUV,126000.0,dólares,True,5 puertas,Seminuevo
+7040000.0,Volkswagen,Amarok,2014,Gris,Diésel,4,Automática,2.0,Pick-Up,125000.0,pesos,False,4 puertas,Antiguo
+3400000.0,Volkswagen,Voyage,2017,Gris,Nafta,4,Manual,1.6,Sedán,83000.0,pesos,False,4 puertas,Seminuevo
+2900000.0,Chevrolet,Prisma,2015,Blanco,Nafta,4,Manual,1.4,Sedán,126000.0,pesos,False,4 puertas,Antiguo
+2500000.0,Chevrolet,Sonic,2013,Gris,Nafta,5,Manual,1.6,Hatchback,102000.0,pesos,False,5 puertas,Antiguo
+2090000.0,Volkswagen,Bora,2011,Negro,Nafta,4,Manual,2.0,Sedán,168200.0,pesos,False,4 puertas,Antiguo
+4700000.0,Chevrolet,Tracker,2017,Plateado,Nafta,5,Automática,1.8,SUV,45100.0,pesos,False,5 puertas,Seminuevo
+65900.0,Ford,Ranger Raptor,2022,Blanco,Diésel,4,Automática,2.0,Pick-Up,1111.0,dólares,True,4 puertas,Moderno
+77490.0,RAM,1500,2022,Blanco,Nafta,4,Automática,5.7,Pick-Up,4700.0,dólares,True,4 puertas,Moderno
+16500.0,Ford,Focus III,2017,Gris,Nafta,5,Automática,2.0,Hatchback,75000.0,dólares,True,5 puertas,Seminuevo
+2990000.0,Volkswagen,Suran Cross,2014,,Nafta,5,Manual,1.6,Monovolumen,120000.0,pesos,False,5 puertas,Antiguo
+2850000.0,Peugeot,308,2012,Blanco,Nafta,5,Manual,1.6,Hatchback,136000.0,pesos,False,5 puertas,Antiguo
+5050000.0,Peugeot,2008,2019,Blanco,Nafta,5,Manual,1.6,SUV,29530.0,pesos,False,5 puertas,Moderno
+3800000.0,Chevrolet,Onix,2018,Gris,Nafta,5,Manual,1.4,Hatchback,28300.0,pesos,False,5 puertas,Seminuevo
+6700000.0,Honda,HR-V,2018,Gris,Nafta,5,Automática,1.8,SUV,99700.0,pesos,False,5 puertas,Seminuevo
+4989900.0,Volkswagen,T-Cross,2019,Rojo,Nafta,5,Manual,1.6,SUV,69100.0,pesos,False,5 puertas,Moderno
+6290000.0,Volkswagen,T-Cross,2019,Gris,Nafta,5,Manual,1.6,SUV,30000.0,pesos,False,5 puertas,Moderno
+7789900.0,Volkswagen,Amarok,2018,Azul,Diésel,4,Manual,2.0,Pick-Up,99100.0,pesos,False,4 puertas,Seminuevo
+31000.0,Mercedes-Benz,Clase A,2017,Plateado,Nafta,5,Manual,1.6,Hatchback,59000.0,dólares,True,5 puertas,Seminuevo
+5890000.0,Chevrolet,S10,2016,Blanco,Diésel,4,Manual,2.8,Pick-Up,143000.0,pesos,False,4 puertas,Seminuevo
+7889900.0,Volkswagen,Amarok,2018,Blanco,Diésel,4,Manual,2.0,Pick-Up,79000.0,pesos,False,4 puertas,Seminuevo
+3489900.0,Hyundai,Tucson,2011,Gris,Nafta,5,Manual,2.0,SUV,137000.0,pesos,False,5 puertas,Antiguo
+79000.0,BMW,Serie 2,2021,Azul,Nafta,2,Automática,2.0,Coupé,4100.0,dólares,True,2-3 puertas,Moderno
+46999.0,Mercedes-Benz,Clase A,2017,Blanco,Nafta,5,Automática,2.0,Hatchback,12000.0,dólares,True,5 puertas,Seminuevo
+4490000.0,Fiat,Toro,2017,Plateado,Diésel,4,Manual,2.0,Pick-Up,65000.0,pesos,False,4 puertas,Seminuevo
+6200000.0,Toyota,Corolla,2019,Blanco,Nafta,4,Automática,1.8,Sedán,31000.0,pesos,False,4 puertas,Moderno
+128000.0,Ford,F-150,2020,Blanco,Diésel,4,Automática,2.0,Pick-Up,52900.0,dólares,True,4 puertas,Moderno
+90000.0,BMW,Serie 2,2021,Azul,Nafta,2,Automática,3.0,Coupé,2500.0,dólares,True,2-3 puertas,Moderno
+68000.0,Audi,S3,2018,Azul,Nafta,3,Automática,2.0,Hatchback,25500.0,dólares,True,2-3 puertas,Seminuevo
+235000.0,Audi,R8 Coupé,2011,Blanco,Nafta,2,Automática,5.2,Coupé,19200.0,dólares,True,2-3 puertas,Antiguo
+3280000.0,Citroën,C4 Lounge,2016,Blanco,Nafta,4,Automática,1.6,Sedán,100000.0,pesos,False,4 puertas,Seminuevo
+30000.0,Honda,HR-V,2020,Blanco,Nafta,5,Automática,1.8,SUV,20000.0,dólares,True,5 puertas,Moderno
+6199999.0,Toyota,Corolla,2019,Blanco,Nafta,4,Automática,1.8,Sedán,31000.0,pesos,False,4 puertas,Moderno
+15000.0,Volkswagen,Vento,2014,Gris,Nafta,4,Automática,2.0,Sedán,119000.0,dólares,True,4 puertas,Antiguo
+4739600.0,Chevrolet,Tracker,2017,Blanco,Nafta,5,Manual,1.8,SUV,47000.0,pesos,False,5 puertas,Seminuevo
+4150000.0,Ford,Focus III,2019,Blanco,Nafta/GNC,4,Manual,1.6,Sedán,57000.0,pesos,False,4 puertas,Moderno
+2550000.0,Renault,Sandero,2017,Blanco,Nafta,5,Manual,1.6,Hatchback,120000.0,pesos,False,5 puertas,Seminuevo
+2800000.0,Volkswagen,Gol Trend,2016,Gris,Nafta,5,Manual,1.6,Hatchback,82000.0,pesos,False,5 puertas,Seminuevo
+3150000.0,Chevrolet,Onix,2015,Gris,Nafta,5,Automática,1.4,Hatchback,67000.0,pesos,False,5 puertas,Antiguo
+24800.0,BMW,Serie 3,2008,Negro,Nafta,2,Manual,3.0,Coupé,91400.0,dólares,True,2-3 puertas,Antiguo
+2050000.0,Volkswagen,Gol,2014,Gris,Nafta,5,Manual,1.4,Hatchback,43000.0,pesos,False,5 puertas,Antiguo
+34900.0,Honda,CR-V,2016,Negro,Nafta,5,Automática,2.4,SUV,62000.0,dólares,True,5 puertas,Seminuevo
+10900000.0,Volkswagen,Tiguan Allspace,2021,Gris,Nafta,5,Automática,1.4,SUV,48500.0,pesos,False,5 puertas,Moderno
+2050000.0,Chevrolet,Meriva,2012,Gris,Nafta/GNC,5,Manual,1.8,Monovolumen,98000.0,pesos,False,5 puertas,Antiguo
+8300000.0,Jeep,Compass,2019,Blanco,Nafta,5,Automática,2.4,SUV,36000.0,pesos,False,5 puertas,Moderno
+3189900.0,Chevrolet,Onix,2016,Rojo,Nafta,5,Manual,1.4,Hatchback,60000.0,pesos,False,5 puertas,Seminuevo
+8300000.0,Jeep,Compass,2019,Blanco,Nafta,5,Manual,2.4,SUV,36000.0,pesos,False,5 puertas,Moderno
+1200000.0,Chevrolet,Corsa,2008,Plateado,Nafta,3,Manual,1.6,Hatchback,150000.0,pesos,False,2-3 puertas,Antiguo
+11400000.0,Ford,Territory,2022,Blanco,Nafta,5,Automática,1.5,SUV,1000.0,pesos,False,5 puertas,Moderno
+3600000.0,Peugeot,308,2014,Gris,Nafta,5,Automática,1.6,Hatchback,118000.0,pesos,False,5 puertas,Antiguo
+4700000.0,Citroën,C4 Cactus,2018,Negro,Nafta,5,Automática,1.2,SUV,39600.0,pesos,False,5 puertas,Seminuevo
+2800000.0,Chevrolet,Prisma,2016,Negro,Nafta,4,Manual,1.4,Sedán,70943.0,pesos,False,4 puertas,Seminuevo
+4600000.0,Renault,Captur,2017,Blanco,Nafta,5,Automática,2.0,SUV,42800.0,pesos,False,5 puertas,Seminuevo
+3800000.0,Citroën,Berlingo,2015,Gris,Diésel,5,Manual,1.6,Monovolumen,134545.0,pesos,False,5 puertas,Antiguo
+19500.0,Mini,Cooper Countryman,2014,Azul,Nafta,5,Automática,1.6,Hatchback,119000.0,dólares,True,5 puertas,Antiguo
+6646000.0,Ford,Ranger,2020,Blanco,Diésel,4,Manual,2.2,Pick-Up,127000.0,pesos,False,4 puertas,Moderno
+3355000.0,Chevrolet,Prisma,2019,Negro,Nafta/GNC,4,Manual,1.4,Sedán,83000.0,pesos,False,4 puertas,Moderno
+2800000.0,Ford,Ka,2016,Rojo,Nafta,5,Manual,1.5,Hatchback,61000.0,pesos,False,5 puertas,Seminuevo
+7100000.0,Volkswagen,Vento,2018,Gris,Nafta,4,Manual,2.0,Sedán,120000.0,pesos,False,4 puertas,Seminuevo
+2165000.0,Chevrolet,Celta,2014,Negro,Nafta/GNC,5,Manual,1.4,Hatchback,69000.0,pesos,False,5 puertas,Antiguo
+4890000.0,Volkswagen,Tiguan,2012,Gris,Nafta,5,Automática,2.0,SUV,148000.0,pesos,False,5 puertas,Antiguo
+41990.0,Toyota,SW4,2016,Blanco,Diésel,5,Automática,2.8,SUV,73000.0,dólares,True,5 puertas,Seminuevo
+11989900.0,RAM,1500,2017,Gris,Nafta,4,Automática,5.7,Pick-Up,79100.0,pesos,False,4 puertas,Seminuevo
+8900.0,Volvo,C30,2008,Negro,Nafta,5,Manual,2.0,Hatchback,173000.0,dólares,True,5 puertas,Antiguo
+10359900.0,DS,DS3 Crossback,2021,Azul,Nafta,5,Automática,1.2,Hatchback,15100.0,pesos,False,5 puertas,Moderno
+10900000.0,Volkswagen,Tiguan Allspace,2021,Gris,Nafta,5,Automática,1.4,SUV,48750.0,pesos,False,5 puertas,Moderno
+10000.0,Volvo,960,1995,Gris,Nafta,5,Manual,3.0,Rural,125000.0,dólares,True,5 puertas,Antiguo
+10359900.0,DS,DS3 Crossback,2021,Verde,Nafta,5,Automática,1.2,Hatchback,15000.0,pesos,False,5 puertas,Moderno
+23000.0,Volkswagen,Amarok,2016,Azul,Diésel,4,Manual,2.0,Pick-Up,215000.0,dólares,True,4 puertas,Seminuevo
+1698000.0,Ford,Ka,2011,,Nafta,3,Manual,1.6,Hatchback,97000.0,pesos,False,2-3 puertas,Antiguo
+7390000.0,Volkswagen,Amarok,2016,Negro,Diésel,4,Manual,2.0,Pick-Up,135000.0,pesos,False,4 puertas,Seminuevo
+13500.0,Volkswagen,Tiguan,2009,Plateado,Diésel,5,Automática,2.0,SUV,170000.0,dólares,True,5 puertas,Antiguo
+9300000.0,Ford,Territory,2022,Blanco,Nafta,5,Automática,1.5,SUV,10897.0,pesos,False,5 puertas,Moderno
+3790000.0,Ford,Ecosport,2017,Gris,Nafta,5,Manual,1.6,SUV,74000.0,pesos,False,5 puertas,Seminuevo
+5890000.0,Volkswagen,T-Cross,2019,Gris,Nafta,5,Automática,1.6,SUV,88000.0,pesos,False,5 puertas,Moderno
+15990.0,Jeep,Patriot,2012,Negro,Nafta,5,Manual,2.0,SUV,119000.0,dólares,True,5 puertas,Antiguo
+24500.0,Volkswagen,Nivus,2021,Gris,Nafta,5,Automática,1.0,SUV,10000.0,dólares,True,5 puertas,Moderno
+4989900.0,Volkswagen,T-Cross,2019,Violeta,Nafta,5,Manual,1.6,SUV,69000.0,pesos,False,5 puertas,Moderno
+9900000.0,Toyota,RAV4,2017,Gris,Nafta,5,Automática,2.5,SUV,83100.0,pesos,False,5 puertas,Seminuevo
+7250000.0,Toyota,Corolla,2021,Negro,Nafta,4,Automática,1.8,Sedán,29120.0,pesos,False,4 puertas,Moderno
+4100000.0,Renault,Duster,2018,Blanco,Nafta/GNC,5,Manual,1.6,SUV,111000.0,pesos,False,5 puertas,Seminuevo
+4100000.0,Chevrolet,Cruze II,2016,Blanco,Nafta,4,Manual,1.4,Sedán,63000.0,pesos,False,4 puertas,Seminuevo
+9900000.0,Jeep,Compass,2022,Plateado,Nafta,5,Automática,1.3,SUV,1800.0,pesos,False,5 puertas,Moderno
+6589900.0,Mercedes-Benz,Sprinter,2015,Blanco,Diésel,2,Manual,2.1,Furgón,179100.0,pesos,False,2-3 puertas,Antiguo
+14500.0,BMW,Serie 3,2008,Gris,Nafta,4,Manual,2.0,Sedán,73000.0,dólares,True,4 puertas,Antiguo
+2400000.0,Renault,Fluence,2011,Gris,Nafta,4,Manual,1.6,Sedán,89000.0,pesos,False,4 puertas,Antiguo
+30990.0,Jeep,Compass,2017,Blanco,Nafta,5,Automática,2.4,SUV,41000.0,dólares,True,5 puertas,Seminuevo
+430000.0,Audi,R8 Coupé,2020,Azul,Nafta,2,Automática,5.2,Coupé,3000.0,dólares,True,2-3 puertas,Moderno
+13499.0,Mitsubishi,Outlander,2012,Negro,Nafta,5,Automática,2.4,SUV,168000.0,dólares,True,5 puertas,Antiguo
+3600000.0,Citroën,DS4,2012,Gris,Nafta,5,Automática,1.6,Hatchback,86000.0,pesos,False,5 puertas,Antiguo
+3350000.0,Chevrolet,Prisma,2017,Blanco,Nafta,4,Manual,1.4,Sedán,121000.0,pesos,False,4 puertas,Seminuevo
+2650000.0,Renault,Duster,2013,Gris,Nafta,5,Manual,1.6,SUV,106000.0,pesos,False,5 puertas,Antiguo
+5350000.0,Renault,Duster Oroch,2019,Blanco,Nafta,5,Manual,2.0,SUV,28000.0,pesos,False,5 puertas,Moderno
+1950000.0,Peugeot,504,1996,,Diésel,4,Manual,2.3,Sedán,99000.0,pesos,False,4 puertas,Antiguo
+5650000.0,Toyota,Corolla,2017,Plateado,Nafta,4,Automática,1.8,Sedán,55000.0,pesos,False,4 puertas,Seminuevo
+3600000.0,Citroën,Aircross,2018,Blanco,Nafta,5,Automática,1.6,Hatchback,67000.0,pesos,False,5 puertas,Seminuevo
+6790000.0,Chevrolet,Tracker,2022,Blanco,Nafta,5,Manual,1.2,SUV,1400.0,pesos,False,5 puertas,Moderno
+1860000.0,Renault,Logan,2014,Negro,Nafta,4,Manual,1.6,Sedán,86000.0,pesos,False,4 puertas,Antiguo
+4800000.0,Toyota,Yaris,2019,Blanco,Nafta,4,Automática,1.5,Sedán,35000.0,pesos,False,4 puertas,Moderno
+4190000.0,Fiat,Cronos,2021,Gris,Nafta,4,Manual,1.3,Sedán,21000.0,pesos,False,4 puertas,Moderno
+3400000.0,Peugeot,2008,2017,Gris,Nafta,5,Manual,1.6,SUV,70000.0,pesos,False,5 puertas,Seminuevo
+39990.0,Toyota,Hilux,2022,Gris,Diésel,4,Automática,2.8,Pick-Up,18000.0,dólares,True,4 puertas,Moderno
+2790000.0,Toyota,Corolla,2013,Plateado,Nafta,4,Manual,1.8,Sedán,143000.0,pesos,False,4 puertas,Antiguo
+8900000.0,Chevrolet,Tracker,2020,Plateado,Nafta,5,Automática,1.2,SUV,37000.0,pesos,False,5 puertas,Moderno
+1990000.0,Citroën,Berlingo,2009,Plateado,Nafta,5,Manual,1.4,Furgón,220000.0,pesos,False,5 puertas,Antiguo
+9100000.0,Dodge,Journey,2018,Negro,Nafta,5,Manual,3.6,SUV,41800.0,pesos,False,5 puertas,Seminuevo
+3075000.0,Chevrolet,Onix,2016,Plateado,Nafta,5,Manual,1.4,Hatchback,58500.0,pesos,False,5 puertas,Seminuevo
+3290000.0,Ford,Ka,2018,Blanco,Nafta,5,Manual,1.5,Hatchback,30000.0,pesos,False,5 puertas,Seminuevo
+2390000.0,Citroën,C4,2014,Blanco,Nafta,5,Automática,2.0,Hatchback,76000.0,pesos,False,5 puertas,Antiguo
+46990.0,Volkswagen,Golf,2018,Blanco,Nafta,5,Automática,2.0,Hatchback,15300.0,dólares,True,5 puertas,Seminuevo
+2850000.0,Chevrolet,Onix,2016,Plateado,Nafta,5,Manual,1.4,Hatchback,68000.0,pesos,False,5 puertas,Seminuevo
+3190000.0,Renault,Sandero Stepway,2018,Plateado,Nafta/GNC,5,Manual,1.6,Hatchback,52000.0,pesos,False,5 puertas,Seminuevo
+90000.0,Jeep,Grand Cherokee,2017,Gris,Nafta,5,Automática,6.4,SUV,35000.0,dólares,True,5 puertas,Seminuevo
+4950000.0,Toyota,Yaris,2019,Blanco,Nafta,4,Manual,1.5,Sedán,37000.0,pesos,False,4 puertas,Moderno
+2300000.0,Citroën,C3 Picasso,2011,Negro,Nafta,5,Manual,1.6,Hatchback,114600.0,pesos,False,5 puertas,Antiguo
+15900.0,Volkswagen,Passat,2012,Gris,Nafta,4,Automática,2.0,Sedán,147000.0,dólares,True,4 puertas,Antiguo
+3098900.0,Ford,Ka,2018,Blanco,Nafta,5,Manual,1.5,Hatchback,58000.0,pesos,False,5 puertas,Seminuevo
+2499700.0,Peugeot,408,2011,Negro,Nafta,4,Automática,2.0,Sedán,80000.0,pesos,False,4 puertas,Antiguo
+4149800.0,Peugeot,208,2018,Gris,Nafta,5,Automática,1.6,Hatchback,33000.0,pesos,False,5 puertas,Seminuevo
+3998700.0,Ford,Ecosport,2016,Negro,Nafta,5,Manual,1.6,SUV,80000.0,pesos,False,5 puertas,Seminuevo
+3249800.0,Ford,Fiesta Kinetic Design,2015,Azul,Nafta,5,Manual,1.6,Hatchback,55000.0,pesos,False,5 puertas,Antiguo
+2799800.0,Citroën,C3,2013,Gris,Nafta,5,Manual,1.6,Hatchback,34000.0,pesos,False,5 puertas,Antiguo
+3949800.0,Volkswagen,Suran,2019,Gris,Nafta,5,Manual,1.6,Monovolumen,48000.0,pesos,False,5 puertas,Moderno
+2781000.0,Nissan,March,2015,Rojo,Nafta,5,Manual,1.6,Hatchback,51000.0,pesos,False,5 puertas,Antiguo
+4449800.0,Peugeot,208,2020,Gris,Nafta,5,Manual,1.6,Hatchback,11000.0,pesos,False,5 puertas,Moderno
+11290000.0,Ford,Territory,2022,Negro,Nafta,5,Automática,1.5,SUV,1000.0,pesos,False,5 puertas,Moderno
+3450000.0,Toyota,Etios,2017,Blanco,Nafta,5,Manual,1.5,Hatchback,87000.0,pesos,False,5 puertas,Seminuevo
+3000000.0,Nissan,March,2018,Gris,Nafta,5,Manual,1.6,Hatchback,67082.0,pesos,False,5 puertas,Seminuevo
+3190000.0,Peugeot,3008,2013,Negro,Nafta,5,Manual,1.6,Monovolumen,135000.0,pesos,False,5 puertas,Antiguo
+7700000.0,Honda,CR-V,2017,Gris,Nafta,5,Automática,2.4,SUV,154451.0,pesos,False,5 puertas,Seminuevo
+2890000.0,Chevrolet,Cruze,2014,Gris,Nafta,5,Manual,1.8,Hatchback,107000.0,pesos,False,5 puertas,Antiguo
+5250000.0,Chevrolet,Tracker,2018,Gris,Nafta,5,Automática,1.8,SUV,52000.0,pesos,False,5 puertas,Seminuevo
+46000.0,Volkswagen,Amarok,2019,Gris,Diésel,4,Automática,3.0,Pick-Up,49000.0,dólares,True,4 puertas,Moderno
+3960000.0,Peugeot,2008,2017,Blanco,Nafta,5,Manual,1.6,SUV,75358.0,pesos,False,5 puertas,Seminuevo
+44900.0,Volkswagen,Amarok,2019,Gris,Diésel,4,Automática,3.0,Pick-Up,57500.0,dólares,True,4 puertas,Moderno
+2890000.0,Toyota,Etios,2015,Gris,Nafta,5,Manual,1.5,Hatchback,84000.0,pesos,False,5 puertas,Antiguo
